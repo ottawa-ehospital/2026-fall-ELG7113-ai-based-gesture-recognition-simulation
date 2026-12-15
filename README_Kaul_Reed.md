@@ -12,6 +12,10 @@ Maya Kaul - 300240191
 
 
 
+***\*\*\* add*** jigsaws\_r3d18\_best.pth **from the link in models to the file models -- it was too big for this \*\*\*** 
+
+
+
 **Connected Code:**
 
 \-> run\_gesture\_simulation.py (connection)
